@@ -98,4 +98,4 @@ Total Memory Requests: 3.938 GiB (4032.0 MiB)
 
 ## License
 
-MIT
+GPL v3
